@@ -218,7 +218,7 @@
   var row = function (l, i) {
     var mi = current.mi ? '<em>' + (current.mi[i] < 1 ? 'Under 1 mile' : Math.round(current.mi[i]) + (Math.round(current.mi[i]) === 1 ? ' mile' : ' miles')) + '</em>' : '';
     return '<li data-site="' + i + '"><button type="button" class="site-pick" data-site="' + i + '"><b>Local ' + esc(l.n) + mi + '</b>' + (l.j ? '<span class="j">' + esc(l.j) + '</span>' : '') + '<span>' + esc(l.a[0] || '') + '</span><span>' + esc(cityOf(l)) + '</span></button><span class="go">' +
-      (streetOf(l).length && !isPO(l) ? ib(dirUrl(l), 'dir', 'Directions') : '') + (l.t ? ib(telUrl(l.t), 'phone', 'Call') : '<span class="btn sm"></span>') + '</span></li>';
+      (streetOf(l).length && !isPO(l) ? ib(dirUrl(l), 'dir', 'Directions') : '<span class="btn sm"></span>') + (l.t ? ib(telUrl(l.t), 'phone', 'Call') : '<span class="btn sm"></span>') + (l.w ? ib(l.w, 'globe', 'Website') : '<span class="btn sm"></span>') + '</span></li>';
   };
   var render = function (u) {
     var towns = {}, first = 9999; u.sites.forEach(function (l) { towns[l.c] = 1; if (+l.yr < first) first = +l.yr; });

@@ -425,3 +425,7 @@ aside .nlist a{grid-template-columns:1fr;gap:2px}
 @media (max-width:640px){.zm-title.long{font-size:16px}}
 @media (max-width:380px){.tile span{font-size:11.5px;letter-spacing:0}.ft-col a{font-size:12.5px}#panel h2.long{font-size:18px}.logo{height:36px}.acts .btn{width:40px}.acts .btn .ico{width:40px;height:40px}.hero-card h2{font-size:16px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .slides img{transition:none}}
+
+/* the list under the map: two across, so a row's three buttons (Directions, Call, Website) leave room for its words (Dec 4 2026) */
+.site-list ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:640px){.site-list ul{grid-template-columns:minmax(0,1fr)}}
